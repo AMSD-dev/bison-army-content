@@ -136,6 +136,8 @@ Inside the system, consistency is built through:
 - **Tours of Duty** to create accountability
 - **Simple routines** to reduce decision fatigue
 
+Looking to get started on exposing your nutritional habits? Try [Berri for free](https://berriapp.ca) to spot everyday nutrient gaps in plain words.
+
 This article is general education, not medical advice. If you have a medical condition such as diabetes, are pregnant, or have a history of disordered eating, talk to your doctor or a registered dietitian before changing how you eat around training.
 
 ## Conclusion

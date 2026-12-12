@@ -67,7 +67,7 @@ Push/pull works well for bodyweight training because the movement patterns are e
 - **Legs and core:** squats, lunges, planks, [static holds](/blog/the-power-of-static-holds)
 - **Skill work:** handstand or lever progressions, which fit best early in a session while you're fresh (coaching guidance, not a study result)
 
-New to calisthenics? Start with the [Beginner Calisthenics Guide](/blog/beginner-calisthenics-guide).
+New to calisthenics? Start with the [Beginner Calisthenics Guide](/blog/the-beginners-guide-to-calisthenics)
 
 ## One Body Part Per Day: Does It Work?
 

@@ -26,7 +26,7 @@ There is no single ideal workout plan, but there is an ideal *structure*. Health
 
 ## Why This Matters
 
-Plan-hopping is one of the most common reasons people stall. Every few weeks a new split, a new program or a new influencer routine promises something better, and the old one gets abandoned before it has time to work. As we explained in [Why Consistency Beats Intensity](/blog/consistency-beats-intensity), results come from the training you actually complete over months.
+Plan-hopping is one of the most common reasons people stall. Every few weeks a new split, a new program or a new influencer routine promises something better, and the old one gets abandoned before it has time to work. As we explained in [Why Consistency Beats Intensity](/blog/why-consistency-beats-intensity), results come from the training you actually complete over months.
 
 This article answers four common questions: how push/pull and other splits work, whether to train one body part a day, where cardio belongs, and what builds endurance best. It also shows how to turn the answers into a weekly plan that fits your life.
 

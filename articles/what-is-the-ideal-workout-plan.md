@@ -146,7 +146,7 @@ These are examples built from the principles above, not prescriptions from a stu
 - **Cardio** on two days
 - **Mobility or skill** on a light day
 
-More days don't make a plan better. They only work if you can recover and repeat them. See [Appearance vs. Performance Training](/blog/appearance-vs-performance-training) for how to choose goals that keep you coming back, and [Workout Nutrition](/blog/workout-nutrition-when-and-how-to-eat) for fueling it.
+More days don't make a plan better. They only work if you can recover and repeat them. See [Appearance vs. Performance Training](/blog/the-difference-between-training-for-appearance-and-training-for-performance) for how to choose goals that keep you coming back, and [Workout Nutrition](/blog/workout-nutrition-when-and-how) for fueling it.
 
 ## Common Mistakes
 

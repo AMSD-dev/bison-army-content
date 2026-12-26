@@ -102,6 +102,8 @@ The evidence for fast "cures" is weak, but the basics are well supported by gene
 - **Medication caution.** Nasal decongestants can temporarily raise blood pressure and cause heart palpitations, which matters if you exercise while taking them (Cleveland Clinic, n.d.).
 - **See a doctor** if fever persists, symptoms worsen, or you develop chest tightness or trouble breathing.
 
+For a closer look at food on sick days, see Berri's guide to [eating when sick: what helps and what to skip](https://berriapp.ca/blog/eating-when-sick-what-helps-what-to-skip).
+
 ## Returning to Training After Illness
 
 When symptoms are gone or clearly improving:

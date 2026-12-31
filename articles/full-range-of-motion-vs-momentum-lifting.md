@@ -94,7 +94,7 @@ These tips are coaching guidance, not study results:
 
 - **Don't chase the end range.** Use your full, controlled range, but avoid hanging on your joints at the extreme end under load.
 - **Build strength where you're flexible.** Use slow lowering and a pause in the stretched position to build control there.
-- **Fuel the work.** Training for muscle requires adequate energy and protein. See [Workout Nutrition](/blog/workout-nutrition-when-and-how-to-eat).
+- **Fuel the work.** Training for muscle requires adequate energy and protein. See [Workout Nutrition](/blog/workout-nutrition-when-and-how).
 - **If you have a diagnosed hypermobility condition,** get advice from a physiotherapist or doctor before heavy loading.
 
 ### Does Lifting Make You Stiff?
